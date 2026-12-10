@@ -28,6 +28,7 @@ As fontes do título vêm do Google Fonts, então é preciso internet para vê-l
 - `js/assets.js`: carrega `assets/background.*`
 - `js/online.js`: modo online no navegador (lobby, sala, espelho do estado do servidor)
 - `css/online.css`: estilos da sala online
+- `windows/`: app .NET para Windows que embute o jogo (veja `windows/BuracoCanastra/README.md`)
 - `tests/`: testes e medições de bots que rodam no Node (`run.js`, `level.js`, `load.js`)
 - `server/server.js`: servidor Node (arquivos do jogo + salas por WebSocket); roda `js/rules.js` e `js/ai.js` de verdade
 - `js/main.js`: ligação dos eventos e início do jogo (carrega por último)

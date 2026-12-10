@@ -1,0 +1,24 @@
+# Gera o app de Windows (BuracoCanastra-win-x64.zip) a cada push; baixe em Actions > execução > Artifacts
+name: Windows app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Publicar (autocontido, não precisa instalar .NET)
+        run: dotnet publish windows/BuracoCanastra/BuracoCanastra.csproj -c Release -r win-x64 --self-contained true -o out
+      - name: Compactar
+        run: Compress-Archive -Path out\* -DestinationPath BuracoCanastra-win-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BuracoCanastra-win-x64
+          path: BuracoCanastra-win-x64.zip
