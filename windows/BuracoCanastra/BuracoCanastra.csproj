@@ -8,12 +8,16 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>BuracoCanastra</AssemblyName>
     <RootNamespace>BuracoCanastra</RootNamespace>
-    <ApplicationIcon></ApplicationIcon>
+    <ApplicationIcon>..\..\assets\icon\icon.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <!-- Motor de navegador do Windows (Edge). Já vem instalado no Windows 11 e na maioria dos Windows 10. -->
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\icon\icon.ico" Link="icon.ico" />
   </ItemGroup>
 
   <!-- O jogo (HTML/CSS/JS da raiz do repositório) é copiado para a pasta wwwroot ao lado do .exe -->
