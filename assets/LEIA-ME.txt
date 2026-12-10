@@ -1,0 +1,28 @@
+PASTA DE ARQUIVOS PRÓPRIOS (fundo e sons)
+==========================================
+Coloque seus arquivos aqui e recarregue o jogo. Nada precisa ser configurado.
+O que não existir continua como está (fundo animado Vice e sons sintetizados).
+
+FUNDO DO MENU
+  assets/background.mp4   (ou .webm, .jpg, .jpeg, .png, .webp, .gif)
+  Se houver vídeo e imagem, o vídeo é usado. O vídeo toca mudo e em loop.
+
+SONS  (em assets/sounds/, formato .mp3, .ogg ou .wav, nessa ordem de preferência)
+  deal     carta comprada ou distribuída
+  pile     pegar o lixo
+  drop     descartar
+  meld     baixar um jogo
+  add      adicionar carta a um jogo
+  canasta  fechar uma canastra
+  turn     chegou a sua vez
+  err      jogada inválida
+  tick     clique em botão
+  coin     uma moeda
+  coins    recompensa em moedas
+  buy      comprar na loja
+  eq       equipar item
+  win      vitória
+  lose     derrota
+
+Exemplo: assets/sounds/win.mp3 substitui o som de vitória.
+Sons curtos (menos de 2 s) funcionam melhor, exceto win e lose.
