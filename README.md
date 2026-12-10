@@ -28,6 +28,7 @@ As fontes do título vêm do Google Fonts, então é preciso internet para vê-l
 - `js/assets.js`: carrega `assets/background.*`
 - `js/online.js`: modo online no navegador (lobby, sala, espelho do estado do servidor)
 - `css/online.css`: estilos da sala online
+- `tests/`: testes e medições de bots que rodam no Node (`run.js`, `level.js`, `load.js`)
 - `server/server.js`: servidor Node (arquivos do jogo + salas por WebSocket); roda `js/rules.js` e `js/ai.js` de verdade
 - `js/main.js`: ligação dos eventos e início do jogo (carrega por último)
 
@@ -46,6 +47,10 @@ Regras e bots rodam no servidor (o cliente só mostra a mesa e envia as jogadas)
 
 ## Testes
 Em **Configurações**, o botão **Testes** roda as verificações das regras e simulações completas de partidas entre bots, e mostra o log na tela.
+
+Também dá para rodar fora do navegador, com Node 18+ (sem instalar nada):
+- `node tests/run.js`: as mesmas verificações de regras e simulações, com sementes fixas (sai com erro se algo falhar)
+- `node tests/level.js 2000 pro cas`: mede quanto um nível vence do outro (nível A, nível B, número de partidas)
 
 ## Próximos passos
 - Online: ranking global, tempo limite por jogada e salas públicas.
