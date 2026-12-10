@@ -14,3 +14,5 @@
 /* Celular: botões Menu e Nova partida viram só o ícone, para caber na tela */
 header button,#mn,#nw{white-space:nowrap}
 @media(max-width:560px){#mn,#nw{font-size:0;padding:8px 10px}#mn::before,#nw::before{font-size:20px;margin:0;vertical-align:middle}}
+/* Celular: itens do menu cabem em uma linha com a fonte Righteous */
+@media(max-width:760px){#mn2 button{font-size:18px;letter-spacing:.03em;white-space:nowrap}#mn2 small{font-size:10px}}
